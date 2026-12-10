@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090d">
+  <title>Oreo Chess Lab</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">O</div>
+      <div>
+        <div class="brand-title">OREO <span>CHESS LAB</span></div>
+        <div class="brand-subtitle">Шахматная лаборатория</div>
+      </div>
+      <a class="chess-link" href="https://www.chess.com/analysis" rel="noopener">Chess.com ↗</a>
+    </header>
+
+    <main class="layout">
+      <section class="board-panel">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow">АНАЛИЗ ПОЗИЦИИ</div>
+            <h1>Шахматная доска</h1>
+          </div>
+          <button id="newGame" class="secondary-button" type="button">Новая позиция</button>
+        </div>
+        <div id="board" class="board" role="group" aria-label="Шахматная доска"></div>
+        <div class="board-footer">
+          <span id="turnLabel">Ход белых</span>
+          <span id="gameStatus">Партия не начата</span>
+        </div>
+      </section>
+
+      <aside class="tools-panel">
+        <section class="tool-card engine-card">
+          <div class="eyebrow">STOCKFISH 19 · LITE</div>
+          <h2>Подсказка движка</h2>
+          <p class="muted">Анализируйте тренировочную позицию или завершённую партию. Движок работает локально на устройстве.</p>
+          <button id="analyze" class="primary-button" type="button">Найти лучший ход</button>
+          <div id="engineState" class="engine-state" aria-live="polite">Движок ещё не запускался</div>
+          <div class="result-row">
+            <div>
+              <div class="result-label">ЛУЧШИЙ ХОД</div>
+              <div id="bestMove" class="result-value">—</div>
+            </div>
+            <div>
+              <div class="result-label">ОЦЕНКА</div>
+              <div id="evaluation" class="result-value">—</div>
+            </div>
+          </div>
+          <div id="hintText" class="hint-text">Нажмите «Найти лучший ход», чтобы запустить анализ.</div>
+        </section>
+
+        <section class="tool-card">
+          <div class="eyebrow">ПОЗИЦИЯ</div>
+          <h2>FEN</h2>
+          <textarea id="fenInput" rows="3" spellcheck="false" aria-label="Позиция FEN"></textarea>
+          <div class="button-row">
+            <button id="loadFen" class="secondary-button" type="button">Загрузить FEN</button>
+            <button id="copyFen" class="secondary-button" type="button">Копировать</button>
+          </div>
+        </section>
+
+        <section class="tool-card">
+          <div class="eyebrow">РАЗБОР ПАРТИИ</div>
+          <h2>Импорт PGN</h2>
+          <textarea id="pgnInput" rows="4" spellcheck="false" placeholder="Вставьте PGN завершённой партии…" aria-label="Текст партии PGN"></textarea>
+          <button id="loadPgn" class="secondary-button full-button" type="button">Загрузить партию</button>
+          <div id="moveHistory" class="move-history">История ходов появится здесь.</div>
+        </section>
+        <div class="fair-play-note">Oreo Chess Lab — инструмент для обучения и анализа завершённых партий. Не используйте подсказки во время активных рейтинговых матчей.</div>
+      </aside>
+    </main>
+    <footer>OREO CHESS LAB <span>•</span> Локальный анализ на устройстве</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

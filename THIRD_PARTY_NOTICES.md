@@ -1,6 +1,6 @@
 # Third-party notices
 
-## Stockfish.js 19.0.2
+## Stockfish.js 19.0.1
 - Project: https://github.com/nmrugg/stockfish.js
 - License: GNU General Public License v3.0 (GPL-3.0)
 - The APK build downloads the lite single-threaded JavaScript/WebAssembly engine from the official npm package and includes its license text at `licenses/stockfish-GPL-3.0.txt` inside the app assets.

@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.oreo.chesslab'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.oreo.chesslab'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ''
+            versionNameSuffix '-debug'
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+}
+ 
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

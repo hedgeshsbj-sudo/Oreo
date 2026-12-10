@@ -1,0 +1,16 @@
+{
+  "name": "oreo-chess-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/prepare-engine.cjs && vite build"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "stockfish": "19.0.2"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  }
+}
